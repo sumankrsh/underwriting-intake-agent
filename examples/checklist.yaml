@@ -1,0 +1,61 @@
+# Underwriting intake checklist for a made-up regional carrier, Harbourline Mutual.
+# Every name, limit and rule here is synthetic. Copy it and replace with your own guidelines.
+name: Harbourline Mutual commercial property intake
+version: "2026.11"
+
+# Fields every submission must give. Run `uw-intake fields` for the full list.
+required_fields:
+  - insured_name
+  - broker
+  - broker_contact
+  - line_of_business
+  - effective_date
+  - expiry_date
+  - address_state
+  - occupancy
+  - construction
+  - year_built
+  - sprinklered
+  - total_insured_value
+  - requested_limit
+  - deductible
+  - signed_by
+
+# Documents every pack must contain: email, application, sov, loss_runs.
+required_documents:
+  - kind: email
+    label: broker cover email
+  - kind: application
+    label: signed application
+  - kind: sov
+    label: schedule of values
+  - kind: loss_runs
+    label: five years of loss runs
+
+rules:
+  min_notice_days: 15            # days between receipt and inception before it counts as short notice
+  loss_years_required: 5
+  loss_runs_max_age_days: 90     # loss runs valued more than this many days before receipt are stale
+  tiv_tolerance_pct: 5           # how far two documents may disagree on a money value
+  review_year_built_before: 1970 # older buildings need roof, wiring and plumbing update years
+  unsprinklered_tiv_limit: 5000000
+  large_loss_year: 250000        # a policy year with more incurred than this is referred
+  max_claims: 6                  # more claims than this across the loss history is referred
+
+appetite:
+  states: [IL, IN, MI, MN, OH, WI]
+  excluded_occupancies: [fireworks, explosives, cannabis, demolition]
+  referral_occupancies: [cold storage, woodworking]
+
+# Who may decide, and the largest total insured value each may approve.
+authority:
+  - name: Dana Whitfield
+    role: underwriter
+    max_tiv: 10000000
+  - name: Marcus Oyelaran
+    role: senior underwriter
+    max_tiv: 25000000
+
+# Extra labels your brokers' forms use, mapped to a field.
+field_aliases:
+  insured_name: [legal name of applicant]

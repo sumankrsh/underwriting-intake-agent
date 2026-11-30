@@ -1,0 +1,14 @@
+COMMERCIAL PROPERTY APPLICATION
+Harbourline Mutual (synthetic example)
+
+Named Insured: Pinecrest Fireworks Supply
+Mailing Address: 5 Pinecrest Ln, Dayton, OH 45402
+Broker: Buckeye Commercial Insurance
+Line of Business: Commercial Property
+Proposed Effective Date: 2027-01-15
+Expiration Date: 2028-01-15
+Occupancy: Retail and wholesale fireworks and novelty goods
+Total Insured Value: $3,450,000
+Requested Limit: $3,450,000
+Deductible: $10,000
+Signed By: Jo Ellen Marsh, President, 6 Nov 2026

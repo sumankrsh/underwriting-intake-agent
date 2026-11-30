@@ -1,0 +1,4 @@
+location,address,state,occupancy,construction,year_built,sprinklered,building_value,contents_value,bi_value
+1,410 Nicollet Mall Minneapolis,MN,Dental clinic,Fire resistive,2001,Yes,1400000,620000,180000
+2,88 Grand Ave St Paul,MN,Dental clinic,Joisted masonry,1984,Yes,1150000,540000,160000
+3,2700 Hwy 7 Hopkins,MN,Dental clinic,Non-combustible,2015,Yes,620000,320000,122000

@@ -1,0 +1,4 @@
+location,address,state,occupancy,construction,year_built,sprinklered,building_value,contents_value,bi_value
+1,2200 Alder St Milwaukee,WI,Cold storage,Non-combustible,1979,Yes,6200000,2100000,900000
+2,18 Harbor Rd Racine,WI,Cold storage,Non-combustible,1996,Yes,4100000,1600000,600000
+3,901 Commerce Way Kenosha,WI,Cold storage,Masonry non-combustible,2011,Yes,2000000,600000,300000

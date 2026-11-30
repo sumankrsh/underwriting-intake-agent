@@ -1,0 +1,3 @@
+location,address,state,occupancy,construction,year_built,sprinklered,building_value,contents_value,bi_value
+1,5 Pinecrest Ln Dayton,OH,Retail store,Non-combustible,1999,Yes,1500000,700000,250000
+2,3300 Dixie Hwy Florence,KY,Retail store,Non-combustible,2008,Yes,600000,300000,100000

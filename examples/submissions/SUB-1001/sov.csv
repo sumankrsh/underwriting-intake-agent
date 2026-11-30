@@ -1,0 +1,3 @@
+location,address,state,occupancy,construction,year_built,sprinklered,building_value,contents_value,bi_value
+1,1180 W Fulton Market Chicago,IL,Bakery,Joisted masonry,1988,Yes,2600000,900000,700000
+2,455 Industrial Dr Elgin,IL,Warehouse,Non-combustible,2004,Yes,1200000,500000,200000

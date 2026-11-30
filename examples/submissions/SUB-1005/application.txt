@@ -1,0 +1,14 @@
+COMMERCIAL PROPERTY APPLICATION
+Harbourline Mutual (synthetic example)
+
+Named Insured: Copperleaf Dental Group PLLC
+Mailing Address: 410 Nicollet Mall, Minneapolis, MN 55401
+Broker: Twin Cities Brokerage
+Line of Business: Commercial Property
+Proposed Effective Date: 1 March 2027
+Expiration Date: 1 March 2028
+Occupancy: Dental clinics
+Total Insured Value: $4,200,000
+Requested Limit: $4,200,000
+Deductible: $5,000
+Signed By: Dr. Helen Brandt, Managing Partner, 13 Nov 2026

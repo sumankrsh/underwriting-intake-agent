@@ -1,0 +1,18 @@
+COMMERCIAL PROPERTY APPLICATION
+Harbourline Mutual (synthetic example)
+
+Named Insured: Northwind Bakery Co
+Mailing Address: 1180 W Fulton Market, Chicago, IL 60607
+Broker: Lakeshore Brokers
+Line of Business: Commercial Property
+Proposed Effective Date: 01/01/2027
+Expiration Date: 01/01/2028
+Occupancy: Wholesale bakery and bread distribution
+NAICS Code: 311812
+Annual Revenue: $14,200,000
+Number of Employees: 86
+Total Insured Value: $6,100,000
+Requested Limit: $6,100,000
+Deductible: $10,000
+Prior Carrier: Midway Casualty (synthetic)
+Signed By: Tomas Reyes, CFO, 28 Oct 2026

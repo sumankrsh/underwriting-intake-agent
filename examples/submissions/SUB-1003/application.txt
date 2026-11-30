@@ -1,0 +1,17 @@
+COMMERCIAL PROPERTY APPLICATION
+Harbourline Mutual (synthetic example)
+
+Named Insured: Ridgeline Auto Body Inc
+Mailing Address: 77 Ridgeline Pkwy, Fort Wayne, IN 46802
+Broker: Prairie Insurance Group
+Line of Business: Commercial Property
+Proposed Effective Date: 11/20/2026
+Expiration Date: 11/20/2027
+Occupancy: Auto body repair and paint shop
+Construction: Masonry
+Year Built: 1962
+Sprinklered: TBD
+Total Insured Value: $2,300,000
+Requested Limit: $2,300,000
+Deductible: $5,000
+Signed By: Dale Hutchins, Owner, 12 Nov 2026
